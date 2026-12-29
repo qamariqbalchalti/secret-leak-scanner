@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secret-leak-scanner"
+version = "1.0.0"
+description = "Defensive Python scanner that finds leaked API keys, tokens and passwords in your own code — with always-redacted reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["cybersecurity", "secret-scanning", "api-keys", "devsecops", "python"]
+
+[project.scripts]
+secret-leak-scanner = "secret_scanner.cli:main"
+
+[tool.setuptools]
+packages = ["secret_scanner"]
